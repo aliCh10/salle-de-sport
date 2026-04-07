@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IRONPEAK GYM — Forge Ton Corps</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600;700;900&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<body>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<nav class="navbar navbar-expand-lg" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#">IRON<span>PEAK</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="#features">Équipements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#programs">Programmes</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Abonnements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#schedule">Horaires</a></li>
+        <li class="nav-item"><a class="nav-link" href="#coaches">Coachs</a></li>
+        <li class="nav-item"><a class="nav-link" href="#events">Événements</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item ms-2"><a class="nav-link btn-nav" href="#pricing">Rejoindre</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════ HERO ══════════════ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-number">01</div>
+  <div class="container py-5 mt-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-7">
+        <div class="hero-badge">⚡ Salle N°1 à Tunis</div>
+        <h1 class="hero-title">
+          FORGE<br>
+          <span class="outline">TON</span><br>
+          <span class="accent">CORPS</span>
+        </h1>
+        <p class="hero-sub">L'élite du fitness vous attend. Équipements premium, coachs certifiés et une communauté qui vous pousse à vous surpasser chaque jour.</p>
+        <div class="hero-ctas d-flex gap-3 flex-wrap">
+          <a href="#pricing" class="btn-fire">Commencer Maintenant</a>
+          <a href="#schedule" class="btn-outline-fire">Voir les Horaires</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-num" data-count="2400">0</div>
+            <div class="stat-label">Membres Actifs</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="18">0</div>
+            <div class="stat-label">Coachs Experts</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-num" data-count="12">0</div>
+            <div class="stat-label">Années d'Expérience</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-5">
+        <div class="hero-img-wrap">
+          <div class="hero-img-card">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=480&h=560&q=80" alt="Salle de musculation moderne" class="hero-img-placeholder">
+            <div class="floating-tag tag-top">Premium Gym</div>
+            <div class="floating-tag tag-bot">🔥 Résultats Garantis</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ COUNTER ══════════════ -->
+<div class="counter-section">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3 reveal">
+        <div class="counter-num" data-count="5000">0</div>
+        <div class="counter-label">Séances / Mois</div>
+      </div>
+      <div class="col-6 col-md-3 reveal reveal-delay-1">
+        <div class="counter-num" data-count="98">0</div>
+        <div class="counter-label">% Satisfaction</div>
+      </div>
+      <div class="col-6 col-md-3 reveal reveal-delay-2">
+        <div class="counter-num" data-count="35">0</div>
+        <div class="counter-label">Classes / Semaine</div>
+      </div>
+      <div class="col-6 col-md-3 reveal reveal-delay-3">
+        <div class="counter-num" data-count="1500">0</div>
+        <div class="counter-label">m² d'Espace</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════ FEATURES ══════════════ -->
+<section id="features">
+  <div class="container">
+    <div class="row mb-5">
+      <div class="col-lg-6 reveal">
+        <div class="section-label">Nos Équipements</div>
+        <h2 class="section-title">Tout Ce Dont<br>Vous Avez Besoin</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="col-lg-6 reveal reveal-delay-1">
+        <p style="color:var(--text-muted); line-height:1.8; margin-top:2rem;">IRONPEAK offre l'environnement parfait pour atteindre vos objectifs. Des machines de dernière génération aux espaces fonctionnels, tout est pensé pour votre performance.</p>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal"><div class="feature-card"><div class="feature-icon"><i class="fas fa-dumbbell"></i></div><div class="feature-title">Zone de Musculation</div><p class="feature-text">Plus de 200 machines et équipements libres — barres, haltères, câbles, plateformes — pour tous les groupes musculaires.</p></div></div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-1"><div class="feature-card"><div class="feature-icon"><i class="fas fa-running"></i></div><div class="feature-title">Cardio Zone</div><p class="feature-text">Tapis roulants, vélos elliptiques, rameurs et bikes Technogym connectés pour des sessions cardio optimales.</p></div></div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-2"><div class="feature-card"><div class="feature-icon"><i class="fas fa-fire"></i></div><div class="feature-title">CrossFit Box</div><p class="feature-text">Espace dédié au CrossFit avec racks, kettle-bells, cordes de grimper et plateforme olympique.</p></div></div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-1"><div class="feature-card"><div class="feature-icon"><i class="fas fa-spa"></i></div><div class="feature-title">Studio Yoga & Pilates</div><p class="feature-text">Studio insonorisé avec parquet flottant, miroirs et tout le matériel pour vos pratiques douces et de mobilité.</p></div></div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-2"><div class="feature-card"><div class="feature-icon"><i class="fas fa-fist-raised"></i></div><div class="feature-title">Salle de Boxe</div><p class="feature-text">Rings, sacs lourds, sacs de vitesse et équipements de boxe professionnels pour vos sessions de combat.</p></div></div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-3"><div class="feature-card"><div class="feature-icon"><i class="fas fa-hot-tub"></i></div><div class="feature-title">Recovery Center</div><p class="feature-text">Sauna finlandais, hammam, bain froid et espace stretching pour une récupération optimale après l'effort.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PROGRAMS ══════════════ -->
+<section id="programs" style="background:var(--darker); padding:6rem 0;">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Programmes</div>
+      <h2 class="section-title">Choisissez Votre Discipline</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal"><div class="program-card"><img src="https://images.unsplash.com/photo-1584464491033-06628f3a6b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Musculation" class="program-img"><div class="program-body"><div class="program-name">Musculation <span class="program-level level-beginner">Débutant</span></div><p style="color:var(--text-muted);font-size:.85rem;margin-top:.75rem;line-height:1.6;">Programme structuré de 12 semaines pour poser des bases solides et prendre en masse proprement.</p><div style="display:flex;gap:1rem;margin-top:1rem;font-size:.8rem;color:var(--text-muted);"><span><i class="fas fa-clock" style="color:var(--fire);margin-right:.3rem"></i>3×/semaine</span><span><i class="fas fa-user" style="color:var(--fire);margin-right:.3rem"></i>Groupe</span></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-1"><div class="program-card"><img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Boxe Cardio" class="program-img"><div class="program-body"><div class="program-name">Boxe Cardio <span class="program-level level-inter">Inter.</span></div><p style="color:var(--text-muted);font-size:.85rem;margin-top:.75rem;line-height:1.6;">Combinez technique de boxe et endurance cardiovasculaire dans des sessions explosives de 60 min.</p><div style="display:flex;gap:1rem;margin-top:1rem;font-size:.8rem;color:var(--text-muted);"><span><i class="fas fa-clock" style="color:var(--fire);margin-right:.3rem"></i>4×/semaine</span><span><i class="fas fa-user" style="color:var(--fire);margin-right:.3rem"></i>Groupe</span></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-2"><div class="program-card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="CrossFit Elite" class="program-img"><div class="program-body"><div class="program-name">CrossFit Elite <span class="program-level level-advanced">Avancé</span></div><p style="color:var(--text-muted);font-size:.85rem;margin-top:.75rem;line-height:1.6;">WODs intenses quotidiens. Pour les athlètes qui cherchent la performance totale et le dépassement de soi.</p><div style="display:flex;gap:1rem;margin-top:1rem;font-size:.8rem;color:var(--text-muted);"><span><i class="fas fa-clock" style="color:var(--fire);margin-right:.3rem"></i>5×/semaine</span><span><i class="fas fa-user" style="color:var(--fire);margin-right:.3rem"></i>Petit groupe</span></div></div></div></div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-3"><div class="program-card"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Yoga & Mindfulness" class="program-img"><div class="program-body"><div class="program-name">Yoga & Mindfulness <span class="program-level level-beginner">Tous</span></div><p style="color:var(--text-muted);font-size:.85rem;margin-top:.75rem;line-height:1.6;">Flexibilité, mobilité et bien-être mental. Sessions équilibrées idéales en complément de tout programme sportif.</p><div style="display:flex;gap:1rem;margin-top:1rem;font-size:.8rem;color:var(--text-muted);"><span><i class="fas fa-clock" style="color:var(--fire);margin-right:.3rem"></i>2×/semaine</span><span><i class="fas fa-user" style="color:var(--fire);margin-right:.3rem"></i>Groupe</span></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ PRICING ══════════════ -->
+<section id="pricing">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Abonnements</div>
+      <h2 class="section-title">Investis Dans Ton Avenir</h2>
+      <div class="section-divider mx-auto"></div>
+      <p style="color:var(--text-muted);max-width:500px;margin:1rem auto 0;">Sans engagement — résiliez à tout moment. Premier mois à -50% pour les nouveaux membres.</p>
+    </div>
+
+    <!-- Toggle mensuel / annuel -->
+    <div class="text-center mb-5 reveal">
+      <div class="d-inline-flex align-items-center gap-3 p-2" style="background:var(--surface);border:1px solid rgba(255,255,255,.08);">
+        <span class="condensed fw-bold" style="font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;" id="toggleLabel">Mensuel</span>
+        <div class="form-check form-switch mb-0">
+          <input class="form-check-input" type="checkbox" id="billingToggle" style="width:3rem;height:1.5rem;cursor:pointer;">
+        </div>
+        <span class="condensed fw-bold" style="font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;">Annuel <span style="color:var(--fire);font-size:.7rem;">-20%</span></span>
+      </div>
+    </div>
+
+    <div class="row g-4 align-items-stretch">
+      <!-- Starter -->
+      <div class="col-md-4 reveal">
+        <div class="pricing-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-price"><span>TND</span> <span class="price-val" data-monthly="49" data-annual="39">49</span></div>
+          <div class="plan-period">/ mois · Accès libre</div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i>Accès salle 6h–22h</li>
+            <li><i class="fas fa-check"></i>Zone cardio & musculation</li>
+            <li><i class="fas fa-check"></i>Vestiaires & casiers</li>
+            <li><i class="fas fa-check"></i>Application mobile</li>
+            <li class="disabled"><i class="fas fa-times"></i>Classes de groupe</li>
+            <li class="disabled"><i class="fas fa-times"></i>Coaching personnalisé</li>
+            <li class="disabled"><i class="fas fa-times"></i>Accès recovery center</li>
+          </ul>
+          <a href="#contact" class="btn-outline-fire d-block text-center">Choisir Starter</a>
+        </div>
+      </div>
+      <!-- Pro -->
+      <div class="col-md-4 reveal reveal-delay-1">
+        <div class="pricing-card popular">
+          <div class="popular-badge">⚡ Le Plus Choisi</div>
+          <div class="plan-name">Pro</div>
+          <div class="plan-price"><span>TND</span> <span class="price-val" data-monthly="89" data-annual="71">89</span></div>
+          <div class="plan-period">/ mois · Tout inclus</div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i>Accès illimité 5h–24h</li>
+            <li><i class="fas fa-check"></i>Toutes les zones</li>
+            <li><i class="fas fa-check"></i>Classes de groupe illimitées</li>
+            <li><i class="fas fa-check"></i>2 séances coaching/mois</li>
+            <li><i class="fas fa-check"></i>Bilan nutritionnel</li>
+            <li><i class="fas fa-check"></i>Accès recovery center</li>
+            <li class="disabled"><i class="fas fa-times"></i>Coaching dédié</li>
+          </ul>
+          <a href="#contact" class="btn-fire d-block text-center">Choisir Pro</a>
+        </div>
+      </div>
+      <!-- Elite -->
+      <div class="col-md-4 reveal reveal-delay-2">
+        <div class="pricing-card">
+          <div class="plan-name">Elite</div>
+          <div class="plan-price"><span>TND</span> <span class="price-val" data-monthly="149" data-annual="119">149</span></div>
+          <div class="plan-period">/ mois · VIP complet</div>
+          <ul class="plan-features">
+            <li><i class="fas fa-check"></i>Accès 24h/24, 7j/7</li>
+            <li><i class="fas fa-check"></i>Toutes les zones + VIP</li>
+            <li><i class="fas fa-check"></i>Coach personnel dédié</li>
+            <li><i class="fas fa-check"></i>Suivi nutritionnel mensuel</li>
+            <li><i class="fas fa-check"></i>Recovery center illimité</li>
+            <li><i class="fas fa-check"></i>Invité gratuit 4×/mois</li>
+            <li><i class="fas fa-check"></i>Priorité réservation</li>
+          </ul>
+          <a href="#contact" class="btn-outline-fire d-block text-center">Choisir Elite</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ SCHEDULE ══════════════ -->
+<section id="schedule">
+  <div class="container">
+    <div class="row mb-5 align-items-end">
+      <div class="col-lg-6 reveal">
+        <div class="section-label">Planning Hebdomadaire</div>
+        <h2 class="section-title">Horaires des Classes</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="col-lg-6 reveal reveal-delay-1">
+        <ul class="nav schedule-tabs flex-wrap justify-content-lg-end" id="scheduleTab">
+          <li class="nav-item"><button class="nav-link active" data-day="lundi">Lundi</button></li>
+          <li class="nav-item"><button class="nav-link" data-day="mardi">Mardi</button></li>
+          <li class="nav-item"><button class="nav-link" data-day="mercredi">Mercredi</button></li>
+          <li class="nav-item"><button class="nav-link" data-day="jeudi">Jeudi</button></li>
+          <li class="nav-item"><button class="nav-link" data-day="vendredi">Vendredi</button></li>
+          <li class="nav-item"><button class="nav-link" data-day="samedi">Samedi</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="schedule-grid" id="scheduleGrid"></div>
+  </div>
+</section>
+
+<!-- ══════════════ COACHES ══════════════ -->
+<section id="coaches">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Notre Équipe</div>
+      <h2 class="section-title">Des Coachs d'Exception</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-3 reveal">
+        <div class="coach-card coach-border">
+          <div class="coach-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=380&q=80" alt="Karim Mansouri" style="width:100%;height:100%;object-fit:cover;">
+            <div class="coach-exp">12 ANS</div>
+          </div>
+          <div class="coach-info">
+            <div class="coach-spec">Musculation & Powerlifting</div>
+            <div class="coach-name">KARIM MANSOURI</div>
+            <p class="coach-bio">Champion national de powerlifting 2018–2021. Spécialisé dans la prise de masse et la force maximale.</p>
+            <div class="coach-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+        <div class="coach-card coach-border">
+          <div class="coach-img">
+            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=380&q=80" alt="Sarah Benali" style="width:100%;height:100%;object-fit:cover;">
+            <div class="coach-exp">8 ANS</div>
+          </div>
+          <div class="coach-info">
+            <div class="coach-spec">Boxe & Arts Martiaux</div>
+            <div class="coach-name">SARAH BENALI</div>
+            <p class="coach-bio">Ceinture noire de Muay Thaï, ex-championne régionale de boxe anglaise. Cours dynamiques et techniques.</p>
+            <div class="coach-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-tiktok"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+        <div class="coach-card coach-border">
+          <div class="coach-img">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=380&q=80" alt="Adam Trabelsi" style="width:100%;height:100%;object-fit:cover;">
+            <div class="coach-exp">6 ANS</div>
+          </div>
+          <div class="coach-info">
+            <div class="coach-spec">CrossFit & HIIT</div>
+            <div class="coach-name">ADAM TRABELSI</div>
+            <p class="coach-bio">Certifié CrossFit Level 3. Spécialiste du conditionnement physique et de la performance athlétique.</p>
+            <div class="coach-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-strava"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+        <div class="coach-card coach-border">
+          <div class="coach-img">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=380&q=80" alt="Leila Chaabane" style="width:100%;height:100%;object-fit:cover;">
+            <div class="coach-exp">10 ANS</div>
+          </div>
+          <div class="coach-info">
+            <div class="coach-spec">Yoga & Nutrition</div>
+            <div class="coach-name">LEILA CHAABANE</div>
+            <p class="coach-bio">Professeure de yoga certifiée RYT-500, diététicienne sportive. Approche holistique du bien-être.</p>
+            <div class="coach-social">
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ EVENTS ══════════════ -->
+<section id="events">
+  <div class="container">
+    <div class="row mb-5 align-items-end">
+      <div class="col reveal">
+        <div class="section-label">Prochains Événements</div>
+        <h2 class="section-title">Rejoignez la Communauté</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="col-auto reveal reveal-delay-1">
+        <a href="#" class="btn-outline-fire">Tous les Événements</a>
+      </div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4 reveal">
+        <div class="event-card">
+          <div class="event-img">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="IRONPEAK CHALLENGE 2025" style="width:100%;height:100%;object-fit:cover;">
+            <div class="event-date-badge"><span class="day">15</span><span class="month">MAI</span></div>
+          </div>
+          <div class="event-body">
+            <div class="event-tag">Compétition</div>
+            <div class="event-title">IRONPEAK CHALLENGE 2025</div>
+            <div class="event-meta"><span><i class="fas fa-clock"></i>08h00 – 18h00</span><span><i class="fas fa-users"></i>120 Places</span></div>
+            <p class="event-desc">Compétition interne tous niveaux — musculation, crossfit et défis cardio. Trophées et lots à gagner.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+        <div class="event-card">
+          <div class="event-img" style="background:linear-gradient(135deg,#08001a,#18002d);">
+            🎯
+            <div class="event-date-badge" style="background:#7B61FF;"><span class="day">22</span><span class="month">MAI</span></div>
+          </div>
+          <div class="event-body">
+            <div class="event-tag" style="color:#7B61FF;">Workshop</div>
+            <div class="event-title">Masterclass Nutrition Sport</div>
+            <div class="event-meta"><span><i class="fas fa-clock"></i>10h00 – 13h00</span><span><i class="fas fa-users"></i>40 Places</span></div>
+            <p class="event-desc">Leila Chaabane vous dévoile les secrets d'une alimentation optimisée pour la performance et la récupération.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+        <div class="event-card">
+          <div class="event-img">
+            <img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=200&q=80" alt="BOOTCAMP Sunrise Session" style="width:100%;height:100%;object-fit:cover;">
+            <div class="event-date-badge" style="background:var(--gold);color:#000;"><span class="day">01</span><span class="month">JUN</span></div>
+          </div>
+          <div class="event-body">
+            <div class="event-tag" style="color:var(--gold);">Outdoor</div>
+            <div class="event-title">BOOTCAMP Sunrise Session</div>
+            <div class="event-meta"><span><i class="fas fa-clock"></i>06h00 – 08h00</span><span><i class="fas fa-users"></i>60 Places</span></div>
+            <p class="event-desc">Session d'entraînement en plein air au lever du soleil — cardio, force et cohésion d'équipe sur la plage.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ GALLERY ══════════════ -->
+<section id="gallery">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Galerie</div>
+      <h2 class="section-title">Vis l'Expérience IRONPEAK</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="Salle de musculation" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="Boxe" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="Yoga" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="CrossFit" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="Natation" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=220&q=80" alt="Entraînement intense" class="gallery-content"><div class="gallery-overlay"><i class="fas fa-expand"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ TESTIMONIALS ══════════════ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Témoignages</div>
+      <h2 class="section-title">Ce Que Disent Nos Membres</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 reveal">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">En 6 mois avec Karim, j'ai pris 8 kg de muscle et doublé mes charges. L'ambiance IRONPEAK est incomparable — une vraie famille de guerriers.</p>
+          <div class="testimonial-author"><div class="author-avatar">👨</div><div><div class="author-name">Mehdi Riahi</div><div class="author-title">Membre depuis 2 ans · Plan Elite</div></div></div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal reveal-delay-1">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Les cours de boxe avec Sarah ont transformé ma vie. J'ai perdu 15 kg, gagné en confiance et découvert une passion. Merci IRONPEAK !</p>
+          <div class="testimonial-author"><div class="author-avatar">👩</div><div><div class="author-name">Ines Boughanmi</div><div class="author-title">Membre depuis 1 an · Plan Pro</div></div></div>
+        </div>
+      </div>
+      <div class="col-md-4 reveal reveal-delay-2">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">Le recovery center et le suivi nutritionnel font vraiment la différence. Les coachs sont des professionnels au top. Je recommande à 200%.</p>
+          <div class="testimonial-author"><div class="author-avatar">👨</div><div><div class="author-name">Youssef Hamdi</div><div class="author-title">Membre depuis 3 ans · Plan Elite</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CTA BANNER ══════════════ -->
+<section id="cta-banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 reveal">
+        <h2 class="section-title">Prêt à Changer<br>Ta Vie ?</h2>
+        <p style="font-size:1.1rem;margin-top:0.5rem;">Rejoins plus de 2400 membres qui ont fait d'IRONPEAK leur temple du fitness.</p>
+      </div>
+      <div class="col-lg-5 text-lg-end mt-4 mt-lg-0 reveal reveal-delay-1">
+        <a href="#pricing" class="btn-white">Démarrer Maintenant</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FAQ ══════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4 reveal">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Questions Fréquentes</h2>
+        <div class="section-divider"></div>
+        <p style="color:var(--text-muted);line-height:1.8;">Vous avez d'autres questions ? Notre équipe est disponible 7j/7 pour vous accompagner.</p>
+        <a href="#contact" class="btn-fire mt-3 d-inline-block">Nous Contacter</a>
+      </div>
+      <div class="col-lg-8 reveal reveal-delay-1">
+        <div class="faq-list">
+          <div class="faq-item"><div class="faq-question">Puis-je essayer la salle avant de m'abonner ?<div class="faq-icon"><i class="fas fa-plus"></i></div></div><div class="faq-answer"><p>Absolument ! Nous proposons un accès découverte gratuit d'une journée complète. Vous pourrez tester toutes les installations et rencontrer nos coachs sans engagement.</p></div></div>
+          <div class="faq-item"><div class="faq-question">Y a-t-il un engagement de durée ?<div class="faq-icon"><i class="fas fa-plus"></i></div></div><div class="faq-answer"><p>Non, tous nos abonnements sont sans engagement. Vous pouvez résilier à tout moment avec un préavis de 30 jours. Nous offrons également des forfaits trimestriels et annuels avec des réductions allant jusqu'à 20%.</p></div></div>
+          <div class="faq-item"><div class="faq-question">Les classes de groupe sont-elles incluses dans tous les abonnements ?<div class="faq-icon"><i class="fas fa-plus"></i></div></div><div class="faq-answer"><p>Les classes de groupe sont incluses dans les abonnements Pro et Elite. Les membres Starter peuvent y accéder à l'unité au tarif de 15 TND par session ou en achetant un pack de 10 sessions.</p></div></div>
+          <div class="faq-item"><div class="faq-question">Quels sont les horaires d'ouverture ?<div class="faq-icon"><i class="fas fa-plus"></i></div></div><div class="faq-answer"><p>La salle est ouverte de 5h00 à 24h00 du lundi au vendredi, et de 7h00 à 22h00 le week-end. Les membres Elite ont accès 24h/24 et 7j/7 grâce à leur badge magnétique personnel.</p></div></div>
+          <div class="faq-item"><div class="faq-question">Comment puis-je réserver une séance de coaching ?<div class="faq-icon"><i class="fas fa-plus"></i></div></div><div class="faq-answer"><p>Via notre application mobile IRONPEAK disponible sur iOS et Android, ou directement à l'accueil. Nous recommandons de réserver au moins 48h à l'avance, surtout pour les créneaux du matin.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ CONTACT ══════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5 reveal">
+      <div class="section-label">Contact</div>
+      <h2 class="section-title">Parlons de Vos Objectifs</h2>
+      <div class="section-divider mx-auto"></div>
+    </div>
+    <div class="row g-5">
+      <div class="col-lg-5 reveal">
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><div class="contact-info-title">Adresse</div><div class="contact-info-text">Avenue Habib Bourguiba, Tunis 1000<br>Proche de la station de métro</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+          <div><div class="contact-info-title">Téléphone</div><div class="contact-info-text">+216 71 234 567<br>+216 55 987 654</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div><div class="contact-info-title">Email</div><div class="contact-info-text">contact@ironpeak.tn<br>coaching@ironpeak.tn</div></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-icon"><i class="fas fa-clock"></i></div>
+          <div><div class="contact-info-title">Horaires</div><div class="contact-info-text">Lun–Ven: 05h00 – 24h00<br>Sam–Dim: 07h00 – 22h00</div></div>
+        </div>
+        <div class="social-links mt-4">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-lg-7 reveal reveal-delay-1">
+        <div class="contact-card">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Prénom</label>
+              <input type="text" class="form-control" placeholder="Votre prénom">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Nom</label>
+              <input type="text" class="form-control" placeholder="Votre nom">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="votre@email.com">
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Téléphone</label>
+              <input type="tel" class="form-control" placeholder="+216 XX XXX XXX">
+            </div>
+            <div class="col-12">
+              <label class="form-label">Objectif</label>
+              <select class="form-select">
+                <option value="">Sélectionnez votre objectif</option>
+                <option>Prise de masse musculaire</option>
+                <option>Perte de poids</option>
+                <option>Performance sportive</option>
+                <option>Bien-être & Santé</option>
+                <option>Renseignements abonnement</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Décrivez vos objectifs, vos disponibilités ou vos questions..."></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn-fire w-100" style="clip-path:none;" onclick="handleFormSubmit(this)">Envoyer le Message <i class="fas fa-arrow-right ms-2"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════ FOOTER ══════════════ -->
+<footer>
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-logo">IRON<span>PEAK</span></div>
+        <div class="footer-tagline">Forge Ton Corps. Forge Ton Destin.</div>
+        <p style="color:var(--text-muted);font-size:.85rem;line-height:1.8;margin-top:1rem;max-width:320px;">IRONPEAK est plus qu'une salle de sport — c'est une communauté de personnes déterminées à se dépasser chaque jour.</p>
+        <div class="social-links mt-3">
+          <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Navigation</div>
+        <ul class="footer-links">
+          <li><a href="#features">Équipements</a></li>
+          <li><a href="#programs">Programmes</a></li>
+          <li><a href="#pricing">Abonnements</a></li>
+          <li><a href="#schedule">Horaires</a></li>
+          <li><a href="#coaches">Coachs</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Coaching Perso</a></li>
+          <li><a href="#">Nutrition</a></li>
+          <li><a href="#">Classes Groupe</a></li>
+          <li><a href="#">Recovery</a></li>
+          <li><a href="#">Événements</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <div class="footer-heading">Newsletter</div>
+        <p style="color:var(--text-muted);font-size:.85rem;line-height:1.7;margin-bottom:1.25rem;">Recevez nos conseils fitness, offres exclusives et actualités IRONPEAK.</p>
+        <div class="d-flex gap-0">
+          <input type="email" class="form-control" placeholder="votre@email.com" style="border-right:none!important;">
+          <button style="background:var(--fire);border:1px solid var(--fire);color:#fff;padding:0 1.2rem;flex-shrink:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;letter-spacing:.1em;white-space:nowrap;cursor:pointer;transition:background .2s;" onmouseover="this.style.background='#ff5a28'" onmouseout="this.style.background='var(--fire)'">OK</button>
+        </div>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 footer-bottom">
+      <div>© 2025 IRONPEAK GYM. Tous droits réservés.</div>
+      <div class="d-flex gap-3">
+        <a href="#" style="color:var(--text-muted);text-decoration:none;font-size:.8rem;transition:color .2s;" onmouseover="this.style.color='var(--fire)'" onmouseout="this.style.color='var(--text-muted)'">Mentions légales</a>
+        <a href="#" style="color:var(--text-muted);text-decoration:none;font-size:.8rem;transition:color .2s;" onmouseover="this.style.color='var(--fire)'" onmouseout="this.style.color='var(--text-muted)'">Confidentialité</a>
+        <a href="#" style="color:var(--text-muted);text-decoration:none;font-size:.8rem;transition:color .2s;" onmouseover="this.style.color='var(--fire)'" onmouseout="this.style.color='var(--text-muted)'">CGV</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll to Top -->
+<div id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></div>
+
+<!-- ══════════════ JS ══════════════ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// ── NAVBAR scroll effect
+const nav = document.getElementById('mainNav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 50);
+  document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+});
+
+// ── REVEAL on scroll
+const reveals = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+reveals.forEach(el => observer.observe(el));
+
+// ── COUNTER animation
+function animateCounter(el) {
+  const target = parseInt(el.dataset.count);
+  const duration = 2000;
+  const step = target / (duration / 16);
+  let current = 0;
+  const timer = setInterval(() => {
+    current = Math.min(current + step, target);
+    el.textContent = Math.floor(current).toLocaleString('fr-FR');
+    if (current >= target) clearInterval(timer);
+  }, 16);
+}
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { animateCounter(e.target); counterObs.unobserve(e.target); } });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+// ── PRICING TOGGLE
+const toggle = document.getElementById('billingToggle');
+toggle.addEventListener('change', () => {
+  const annual = toggle.checked;
+  document.querySelectorAll('.price-val').forEach(el => {
+    el.textContent = annual ? el.dataset.annual : el.dataset.monthly;
+  });
+  document.getElementById('toggleLabel').style.color = annual ? 'var(--text-muted)' : 'var(--text)';
+});
+
+// ── SCHEDULE DATA
+const scheduleData = {
+  lundi: [
+    { time: '06:00', class: 'HIIT Matin', coach: 'Adam Trabelsi', duration: '45 min', spots: '8/20', type: 'cardio' },
+    { time: '08:00', class: 'Yoga Flow', coach: 'Leila Chaabane', duration: '60 min', spots: '15/20', type: 'yoga' },
+    { time: '10:00', class: 'Boxe Cardio', coach: 'Sarah Benali', duration: '60 min', spots: '12/15', type: 'boxe' },
+    { time: '12:00', class: 'Pause Muscu', coach: 'Karim Mansouri', duration: '30 min', spots: '20/30', type: 'cardio' },
+    { time: '17:00', class: 'CrossFit WOD', coach: 'Adam Trabelsi', duration: '60 min', spots: '18/20', type: 'crossfit' },
+    { time: '19:00', class: 'Pilates', coach: 'Leila Chaabane', duration: '50 min', spots: '10/15', type: 'yoga' },
+    { time: '20:30', class: 'Powerlifting', coach: 'Karim Mansouri', duration: '90 min', spots: '8/12', type: 'cardio' },
+  ],
+  mardi: [
+    { time: '06:30', class: 'Cardio Burst', coach: 'Adam Trabelsi', duration: '45 min', spots: '14/20', type: 'cardio' },
+    { time: '09:00', class: 'Body Pump', coach: 'Sarah Benali', duration: '60 min', spots: 'COMPLET', type: 'cardio', full: true },
+    { time: '11:00', class: 'Yoga Détente', coach: 'Leila Chaabane', duration: '60 min', spots: '8/20', type: 'yoga' },
+    { time: '17:30', class: 'Boxe Avancée', coach: 'Sarah Benali', duration: '75 min', spots: '7/12', type: 'boxe' },
+    { time: '19:00', class: 'CrossFit Beginners', coach: 'Adam Trabelsi', duration: '60 min', spots: '10/15', type: 'crossfit' },
+    { time: '20:30', class: 'Stretching', coach: 'Leila Chaabane', duration: '45 min', spots: '12/20', type: 'yoga' },
+  ],
+  mercredi: [
+    { time: '06:00', class: 'Morning CrossFit', coach: 'Adam Trabelsi', duration: '60 min', spots: '16/20', type: 'crossfit' },
+    { time: '08:30', class: 'Boxe Débutant', coach: 'Sarah Benali', duration: '60 min', spots: '9/15', type: 'boxe' },
+    { time: '10:00', class: 'Pilates Core', coach: 'Leila Chaabane', duration: '50 min', spots: '11/15', type: 'yoga' },
+    { time: '12:00', class: 'HIIT Express', coach: 'Adam Trabelsi', duration: '30 min', spots: '18/25', type: 'cardio' },
+    { time: '17:00', class: 'Musculation Pro', coach: 'Karim Mansouri', duration: '90 min', spots: 'COMPLET', type: 'cardio', full: true },
+    { time: '19:30', class: 'Yoga Nidra', coach: 'Leila Chaabane', duration: '60 min', spots: '7/20', type: 'yoga' },
+  ],
+  jeudi: [
+    { time: '06:00', class: 'Cardio Endurance', coach: 'Adam Trabelsi', duration: '45 min', spots: '10/20', type: 'cardio' },
+    { time: '09:00', class: 'Yoga Vinyasa', coach: 'Leila Chaabane', duration: '75 min', spots: '13/20', type: 'yoga' },
+    { time: '11:00', class: 'Boxe Cardio', coach: 'Sarah Benali', duration: '60 min', spots: '8/15', type: 'boxe' },
+    { time: '17:30', class: 'WOD CrossFit', coach: 'Adam Trabelsi', duration: '60 min', spots: '19/20', type: 'crossfit' },
+    { time: '19:00', class: 'Powerlifting', coach: 'Karim Mansouri', duration: '90 min', spots: '6/12', type: 'cardio' },
+    { time: '21:00', class: 'Stretching Soir', coach: 'Leila Chaabane', duration: '30 min', spots: '15/25', type: 'yoga' },
+  ],
+  vendredi: [
+    { time: '06:00', class: 'HIIT Explosion', coach: 'Adam Trabelsi', duration: '45 min', spots: '17/20', type: 'cardio' },
+    { time: '08:00', class: 'Yoga Morning', coach: 'Leila Chaabane', duration: '60 min', spots: '14/20', type: 'yoga' },
+    { time: '10:00', class: 'Sparring Boxe', coach: 'Sarah Benali', duration: '90 min', spots: 'COMPLET', type: 'boxe', full: true },
+    { time: '17:00', class: 'CrossFit Team', coach: 'Adam Trabelsi', duration: '60 min', spots: '20/20', type: 'crossfit', full: true },
+    { time: '19:00', class: 'Muscu & Shape', coach: 'Karim Mansouri', duration: '75 min', spots: '9/15', type: 'cardio' },
+  ],
+  samedi: [
+    { time: '08:00', class: 'CrossFit Weekend', coach: 'Adam Trabelsi', duration: '90 min', spots: 'COMPLET', type: 'crossfit', full: true },
+    { time: '10:00', class: 'Yoga All Levels', coach: 'Leila Chaabane', duration: '90 min', spots: '11/25', type: 'yoga' },
+    { time: '11:30', class: 'Boxe Open Mat', coach: 'Sarah Benali', duration: '60 min', spots: '8/15', type: 'boxe' },
+    { time: '14:00', class: 'HIIT Afternoon', coach: 'Adam Trabelsi', duration: '45 min', spots: '16/20', type: 'cardio' },
+    { time: '16:00', class: 'Powerlifting Club', coach: 'Karim Mansouri', duration: '120 min', spots: '10/12', type: 'cardio' },
+  ]
+};
+
+function renderSchedule(day) {
+  const grid = document.getElementById('scheduleGrid');
+  const items = scheduleData[day] || [];
+  grid.innerHTML = items.map(item => `
+    <div class="schedule-item ${item.type}">
+      <div class="schedule-time">${item.time}</div>
+      <div>
+        <div class="schedule-class">${item.class}</div>
+        <div class="schedule-coach"><i class="fas fa-user-circle" style="color:var(--fire);margin-right:.3rem;font-size:.7rem;"></i>${item.coach}</div>
+      </div>
+      <div class="schedule-duration">${item.duration}</div>
+      <div class="schedule-spots">${item.full ? '<span class="full"><i class="fas fa-times-circle" style="margin-right:.2rem"></i>COMPLET</span>' : '<i class="fas fa-users" style="color:var(--fire);margin-right:.3rem;font-size:.7rem;"></i>' + item.spots}</div>
+    </div>
+  `).join('');
+}
+renderSchedule('lundi');
+document.querySelectorAll('#scheduleTab .nav-link').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#scheduleTab .nav-link').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const grid = document.getElementById('scheduleGrid');
+    grid.style.opacity = '0';
+    grid.style.transform = 'translateY(10px)';
+    setTimeout(() => {
+      renderSchedule(btn.dataset.day);
+      grid.style.transition = 'opacity .3s, transform .3s';
+      grid.style.opacity = '1';
+      grid.style.transform = 'translateY(0)';
+    }, 200);
+  });
+});
+
+// ── FAQ Accordion
+document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const answer = item.querySelector('.faq-answer');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-answer').style.maxHeight = '0';
+    });
+    if (!isOpen) {
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// ── Smooth active nav highlight
+const sections = document.querySelectorAll('section[id]');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
+  document.querySelectorAll('.navbar-nav .nav-link').forEach(a => {
+    a.classList.remove('active');
+    if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+  });
+});
+
+// ── Form submit feedback
+function handleFormSubmit(btn) {
+  const orig = btn.innerHTML;
+  btn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i>Envoi en cours...';
+  btn.disabled = true;
+  setTimeout(() => {
+    btn.innerHTML = '<i class="fas fa-check me-2"></i>Message Envoyé !';
+    btn.style.background = '#00C9A7';
+    setTimeout(() => { btn.innerHTML = orig; btn.disabled = false; btn.style.background = ''; }, 3000);
+  }, 1800);
+}
+</script>
+</body>
+</html>
